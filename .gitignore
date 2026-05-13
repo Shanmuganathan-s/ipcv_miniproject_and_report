@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+models/*.joblib
+outputs/*.json
+outputs/*.png
+
+data/processed/
